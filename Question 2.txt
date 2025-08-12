@@ -1,0 +1,26 @@
+1. What Happens When the Number of Hidden Nodes Increases?
+
+Increased Model Capacity:
+	Hidden nodes represent the computational units in a network. Adding more nodes increases the number of parameters (weights and biases), thereby enhancing the model’s ability to 	learn complex and detailed patterns from the data.
+
+Better Fit to Training Data:
+	With more hidden nodes, the model can represent more intricate functions and fit the training data more closely, often 	resulting in higher training accuracy.
+
+Risk of Overfitting:
+	A larger number of nodes can cause the model to overfit the training data. Overfitting occurs when the model memorizes 	the training data, including noise and irrelevant 	fluctuations, instead of learning generalizable patterns. This leads to poor performance on unseen test data despite high training accuracy.
+
+Increased Computational Cost:
+	More nodes require more computations during training and inference, leading to longer training times and higher resource consumption.
+
+2. Pattern of Accuracy as Hidden Nodes Increase
+
+Initial Improvement:
+	Starting with too few hidden nodes, the model is underpowered and cannot capture the data’s complexity, resulting in low accuracy (underfitting). As the number of nodes 	increases, both training and test accuracies improve because the model 	gains the capacity to learn relevant features.
+
+Optimal Performance (The Sweet Spot):
+	At some intermediate number of hidden nodes, the test accuracy reaches its peak. Here, the model is complex enough to generalize well without memorizing noise, achieving the best 	balance between bias and variance.
+
+Overfitting and Divergence:
+	Beyond this point, increasing hidden nodes further leads to overfitting. Training accuracy continues to rise and may approach 100%, but test accuracy declines because the model fails 	to generalize, having learned irrelevant details of the training set.
+
+
